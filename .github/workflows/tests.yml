@@ -1,4 +1,4 @@
-name: Django 5.2 bulk contract
+name: Django 5.2 / 6.1 bulk contract
 on: [push, pull_request]
 jobs:
   test:

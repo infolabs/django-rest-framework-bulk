@@ -1,7 +1,7 @@
 Django REST Framework Bulk — InfLabs
 ===================================
 
-``0.3.0a1`` is an **unreleased modernization candidate**, not the generic PyPI
+``0.3.0a2`` is an **unreleased modernization candidate**, not the generic PyPI
 ``0.2.1`` implementation. It keeps the ``rest_framework_bulk`` namespace and the
 InfLabs lookup/permission hooks required by EDW.
 
@@ -9,7 +9,7 @@ Supported target
 ----------------
 
 * Python 3.12 (metadata requires Python >=3.12; other versions are not verified).
-* Django 5.2 LTS, DRF 3.18.
+* Django 5.2 LTS and Django 6.1, DRF 3.18.
 * Acceptance pins and test/build commands are in ``requirements-dev.txt`` and
   ``tox.ini``. Django <5.2 and DRF 2 are not supported by this candidate.
 

@@ -3,6 +3,11 @@
 History
 -------
 
+0.3.0a2 (unreleased)
+~~~~~~~~~~~~~~~~~~~
+
+* Extend verified compatibility and package metadata to Django 6.1 (``Django>=5.2,<6.2``) on Python 3.12 and DRF 3.18.
+
 0.3.0a1 (unreleased)
 ~~~~~~~~~~~~~~~~~~~
 

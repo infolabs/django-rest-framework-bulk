@@ -21,10 +21,12 @@ setup(
     packages=find_packages(include=['rest_framework_bulk', 'rest_framework_bulk.*'],
         exclude=['rest_framework_bulk.tests', 'rest_framework_bulk.tests.*', 'rest_framework_bulk.drf2', 'rest_framework_bulk.drf2.*']),
     package_data={'rest_framework_bulk': ['templates/rest_framework/horizontal/*.html']},
-    install_requires=['Django>=5.2,<5.3', 'djangorestframework>=3.18,<3.19'],
+    install_requires=['Django>=5.2,<6.2', 'djangorestframework>=3.18,<3.19'],
     classifiers=[
         'Development Status :: 3 - Alpha',
         'Framework :: Django :: 5.2',
+        'Framework :: Django :: 6.0',
+        'Framework :: Django :: 6.1',
         'Intended Audience :: Developers',
         'Programming Language :: Python :: 3',
         'Programming Language :: Python :: 3.12',

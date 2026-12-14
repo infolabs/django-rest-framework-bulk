@@ -14,7 +14,7 @@ def test_version_import_does_not_configure_django():
         [sys.executable, '-I', '-B', '-c',
          'import sys; sys.path.insert(0, sys.argv[1]); '
          'import rest_framework_bulk; '
-         'assert rest_framework_bulk.__version__ == "0.3.0a1"; '
+         'assert rest_framework_bulk.__version__ == "0.3.0a2"; '
          'assert "django.conf" not in sys.modules; '
          'assert "rest_framework_bulk.generics" not in sys.modules', str(root)],
         env=env, check=False, capture_output=True, text=True,
